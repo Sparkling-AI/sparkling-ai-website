@@ -670,8 +670,8 @@ p {
 .compact-project {
     display: grid;
     gap: 1.4rem;
-    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
     padding: 1.35rem;
     border-radius: var(--radius-lg);
 }
@@ -679,11 +679,6 @@ p {
 .compact-copy {
     display: grid;
     gap: 1rem;
-}
-
-.compact-project .compact-media,
-.compact-project .timer-gallery {
-    align-self: center;
 }
 
 .compact-media img {
@@ -908,11 +903,18 @@ p {
     transform: translateY(0);
 }
 
+@media (min-width: 1101px) {
+    /* The two compact cards sit side by side here. Two 3:4.8 phone frames with the gallery gap
+       are exactly as tall as the 16:10 browser frame when the gallery is this wide. */
+    .compact-project .timer-gallery {
+        max-width: calc(78.125% + 0.9rem);
+    }
+}
+
 @media (max-width: 1100px) {
     .hero-shell,
     .feature-project,
     .feature-project-reverse,
-    .compact-project,
     .about-panel {
         grid-template-columns: 1fr;
     }
