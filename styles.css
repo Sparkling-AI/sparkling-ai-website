@@ -11,7 +11,6 @@
     --teal-soft: rgba(15, 118, 110, 0.12);
     --amber: #d8881d;
     --amber-soft: rgba(216, 136, 29, 0.14);
-    --amber-deep: #8a5308;
     --brand-navy: #111827;
     --shadow-soft: 0 18px 60px rgba(23, 32, 52, 0.08);
     --shadow-strong: 0 28px 80px rgba(23, 32, 52, 0.13);
@@ -601,12 +600,6 @@ p {
     border-color: rgba(15, 118, 110, 0.24);
     background: var(--teal-soft);
     color: var(--teal);
-}
-
-.status-pilot {
-    border-color: rgba(216, 136, 29, 0.36);
-    background: var(--amber-soft);
-    color: var(--amber-deep);
 }
 
 .status-open-source {
