@@ -671,7 +671,7 @@ p {
     display: grid;
     gap: 1.4rem;
     grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-    align-items: center;
+    align-items: start;
     padding: 1.35rem;
     border-radius: var(--radius-lg);
 }
@@ -679,6 +679,11 @@ p {
 .compact-copy {
     display: grid;
     gap: 1rem;
+}
+
+.compact-project .compact-media,
+.compact-project .timer-gallery {
+    align-self: center;
 }
 
 .compact-media img {
